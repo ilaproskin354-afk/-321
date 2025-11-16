@@ -1,0 +1,16 @@
+
+:root{--bg:#071029;--card:#0f1724;--accent:#ef4444;--muted:#9aa4b2}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial;background:linear-gradient(180deg,#071029,#071b2a);color:#e6eef8}
+.app{max-width:1200px;margin:20px auto;padding:18px}
+.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.logo{display:flex;gap:12px;align-items:center}
+.brand{font-weight:800;font-size:20px}
+.grid{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+.card{background:var(--card);padding:12px;border-radius:12px}
+.games{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn{padding:8px 10px;border-radius:8px;background:linear-gradient(180deg,#111827,#0b1220);cursor:pointer;border:1px solid rgba(255,255,255,0.03);color:white}
+.input{padding:6px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:inherit;width:140px}
+.log{max-height:280px;overflow:auto;padding:8px;background:rgba(255,255,255,0.02);border-radius:8px;margin-top:8px}
+.small{font-size:13px;color:var(--muted)}
+.games-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.reel{font-size:28px;width:64px;height:64px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.03);border-radius:8px}
